@@ -1,0 +1,5 @@
+Method,Intensity Std,Laplacian Variance,Boundary Contrast
+Gaussian 0.8,0.08868264,7.795489e-05,0.09871694
+Gaussian 1.5,0.08677703,2.3303523e-05,0.09808363
+Gaussian 2.5,0.08315751,8.514178e-06,0.09204809
+Original,0.08974871,0.0005139845,0.09603493

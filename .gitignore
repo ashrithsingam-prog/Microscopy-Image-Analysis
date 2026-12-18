@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+*.pyc
+
+# Original dataset can be downloaded separately
+data/raw/
+
+# Temporary processed files
+data/processed/
